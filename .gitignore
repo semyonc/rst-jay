@@ -1,0 +1,8 @@
+# Rust/Cargo
+target/
+Cargo.lock
+
+# IDE/editor
+.idea/
+.vscode/
+*.iml

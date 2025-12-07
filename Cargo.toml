@@ -1,0 +1,20 @@
+[package]
+name = "rst-jay"
+version = "0.1.0"
+edition = "2025"
+description = "LALR(1) parser generator for C# (Rust port of jay)"
+license = "BSD-3-Clause"
+readme = "README.md"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+thiserror = "1"
+anyhow = "1"
+
+[dev-dependencies]
+tempfile = "3"
+pretty_assertions = "1"
+
+[[bin]]
+name = "jay"
+path = "src/main.rs"
